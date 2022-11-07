@@ -1,1 +1,31 @@
-d
+# week 1
+
+## 2022-11-07 Day01
+
+### 오늘 한 일
+
+- 아이디어 회의 → 쇼츠를 활용한 일기장 앱
+- Feature List 작성 및 소요 시간 예상
+    
+    [Feature List](https://konkukackr-my.sharepoint.com/:x:/g/personal/pdh1018_konkuk_ac_kr/ETsOOyHroTZIjF_Unl9DHgYB7nZZeqZn8PtZNDO_Z2XA7A?e=RqP2Yr)
+    
+- [Figma 화면 구성](https://www.figma.com/file/tp28ougm0WDPCBaQAqJuks/Kalendar-design-(Community)?node-id=0%3A1)
+    
+  <img width="557" alt="image" src="https://user-images.githubusercontent.com/41554049/200275842-3783c7c3-9d15-4895-b886-209f9fea4e0d.png">
+    
+- Project Name 고민 (미완료)
+    - clip
+    - day
+    - shorts
+    - stamp
+
+### 내일 할 일
+
+- Project Name(앱 이름) 정하기
+- Github Repository 생성
+    - wiki 정리
+    - project 생성
+- 그라운드 룰 정하기
+- 컨벤션 정하기
+- 개발 환경 통일
+- 기능적, 기술적 feature list 마무리
