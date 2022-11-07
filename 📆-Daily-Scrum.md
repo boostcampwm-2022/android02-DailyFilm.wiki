@@ -8,7 +8,7 @@
 - 아이디어 회의 → 쇼츠를 활용한 일기장 앱
 - Feature List 작성 및 소요 시간 예상
     
-    [Feature List](https://konkukackr-my.sharepoint.com/:x:/g/personal/pdh1018_konkuk_ac_kr/ETsOOyHroTZIjF_Unl9DHgYB7nZZeqZn8PtZNDO_Z2XA7A?e=RqP2Yr)
+    [Feature List](https://konkukackr-my.sharepoint.com/:x:/g/personal/pdh1018_konkuk_ac_kr/ETsOOyHroTZIjF_Unl9DHgYBx9EifOzm46lHJjjVBcif_g?e=gi8AXI)
     
 - [Figma 화면 구성](https://www.figma.com/file/tp28ougm0WDPCBaQAqJuks/Kalendar-design-(Community)?node-id=0%3A1)
     
