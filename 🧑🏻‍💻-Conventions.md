@@ -379,12 +379,18 @@ instrument ok
 fun `일정을_잘못_가져올_때`()
 ```
 
-### **참고 url**
+## **Git** 컨벤션
 
-[헤이딜러](https://github.com/PRNDcompany/android-style-guide)
 
-[Kotlin 스타일 가이드](https://developer.android.com/kotlin/style-guide?hl=ko)
-
-[혼자서 안드로이드 App 개발하기](https://woowabros.github.io/experience/2020/12/31/developing-an-android-app-in-one-person.html)
-
-[xml 네이밍](https://jeroenmols.com/blog/2016/03/07/resourcenaming/)
+<br>
+<details>
+        <summary>
+                참고 url
+        </summary>
+        <ul>
+                <li><a href="https://github.com/PRNDcompany/android-style-guide">헤이딜러</a></li>
+                <li><a href="https://developer.android.com/kotlin/style-guide?hl=ko">Kotlin 스타일 가이드</a></li>
+                <li><a href="https://woowabros.github.io/experience/2020/12/31/developing-an-android-app-in-one-person.html">혼자서 안드로이드 App 개발하기</a></li>
+                <li><a href="https://jeroenmols.com/blog/2016/03/07/resourcenaming/">xml 네이밍</a></li>
+        </ul>
+</details>
