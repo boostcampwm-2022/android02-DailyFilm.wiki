@@ -3,6 +3,14 @@
                 <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A5%B3-Ground-Rule#%ED%8C%80-%EA%B7%9C%EC%B9%99">팀 규칙</a></li>
         </ul>
 
+<h1> 🧑🏻‍💻 Conventions </h1>
+        <ul>
+                <li><a href="">Android Convention</a></li>
+        </ul>
+        <ul>
+                <li><a href="">Kotlin Convention</a></li>
+        </ul>
+
 <h1> 📅 Daily Scrum </h1>
 	<details>
 		<summary>
