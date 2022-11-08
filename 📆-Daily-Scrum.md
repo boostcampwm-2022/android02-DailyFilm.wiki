@@ -37,5 +37,14 @@
 ### 오늘 한 일
 
 - 프로젝트 이름 정하기 -> DailyFilm
+- 그라운드 룰 작성
+- 코드 컨벤션 작성
+- Git 컨벤션 작성
+- Github Projects, Labels, Milestone 설정
+- 프로젝트 생성 및 gradle 의존성 추가
+- PR로 Issue Resolve 처리
 
 ### 내일 할 일
+- Figma 보충
+- 멘토님과 회의
+- 멘토님 피드백 받은 후에 프로젝트 보충
