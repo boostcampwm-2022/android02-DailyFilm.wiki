@@ -9,6 +9,9 @@
 			Week1
 		</summary>
 		<ul>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-07-day01">2022-11-07 Day01</a></li>
+		</ul>
+		<ul>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-08-day02">2022-11-08 Day02</a></li>
 		</ul>
 	</details>
