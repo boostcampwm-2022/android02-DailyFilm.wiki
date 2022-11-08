@@ -108,6 +108,8 @@ description은 테마 속성으로 분리
  style="@style/Theme.titleTextColor"
 ```
 
+<br>
+
 ## **코틀린 컨벤션**
 
 ### **클래스 명**
