@@ -1,14 +1,14 @@
 <h1> 🥳 Ground Rule </h1>
         <ul>
-                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A5%B3-Ground-Rule#%ED%8C%80-%EA%B7%9C%EC%B9%99">팀 규칙</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A5%B3-Ground-Rule#%ED%8C%80-%EA%B7%9C%EC%B9%99">📚 팀 규칙</a></li>
         </ul>
 
 
 <h1> 🧑🏻‍💻 Conventions </h1>
         <ul>
-                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">Android Convention</a></li>
-                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%BD%94%ED%8B%80%EB%A6%B0-%EC%BB%A8%EB%B2%A4%EC%85%98">Kotlin Convention</a></li>
-                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#git-%EC%BB%A8%EB%B2%A4%EC%85%98">Git Convention</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">🟩 Android Convention</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%BD%94%ED%8B%80%EB%A6%B0-%EC%BB%A8%EB%B2%A4%EC%85%98">🟪 Kotlin Convention</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#git-%EC%BB%A8%EB%B2%A4%EC%85%98">⬛ Git Convention</a></li>
         </ul>
 
 
