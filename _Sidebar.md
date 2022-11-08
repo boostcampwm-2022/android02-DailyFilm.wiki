@@ -5,10 +5,10 @@
 
 <h1> 🧑🏻‍💻 Conventions </h1>
         <ul>
-                <li><a href="">Android Convention</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">Android Convention</a></li>
         </ul>
         <ul>
-                <li><a href="">Kotlin Convention</a></li>
+                <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#%EC%BD%94%ED%8B%80%EB%A6%B0-%EC%BB%A8%EB%B2%A4%EC%85%98">Kotlin Convention</a></li>
         </ul>
 
 <h1> 📅 Daily Scrum </h1>
