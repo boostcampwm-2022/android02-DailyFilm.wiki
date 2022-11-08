@@ -383,6 +383,75 @@ fun `일정을_잘못_가져올_때`()
 
 ## **Git** 컨벤션
 
+### Feature 브랜치 네이밍
+
+```jsx
+Issue #<number> type: subject
+
+body(option)
+
+footer(option)
+```
+
+### Type
+
+- **feat:** 새로운 기능
+- **fix:** 버그 수정
+- **docs:** README, gitignore 주석 수정
+- **refactor:** 코드 리팩터링
+- **test:** 테스트 코드가 추가되거나 리팩터링 시 사용하며 프로덕션 코드는 변경되지 않는다.
+- **chore:** 프로젝트 환경설정 변경, 빌드 구성 변경 등에 사용되며 프로덕션 코드는 변경되지 않는다.
+- **res**
+
+→ 소문자:
+
+### Subject
+
+- 50자 이내
+- 구어체/문장형 X, 명령형으로 작성
+- 마침표 사용 불가
+
+### Body(Option)
+
+- 생략 가능
+- 72자 이내
+- 어떤(What) 작업인지, 작업의 목적(Why)에 대해 작성. 작업을 해결한 방식(How)은 작성 X
+
+### Footer(Option)
+
+[Push/PR Issue 연결](https://www.lesstif.com/gitbook/github-push-pr-pull-request-issue-129008869.html)
+
+- Issue Tracker ID 표시
+- Issue Tracker 유
+    - Fixes: 이슈 수정중 (아직 해결되지 않은 경우)
+    - Resolves: 이슈를 해결했을 때 사용
+    - Ref: 참고할 이슈가 있을 때 사용
+    - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
+
+### Issue & PR 공통 사항
+
+```
+라벨 달기(chore, bug, fix, feature, docs, help wanted, wrong, question)
+- project달기
+- Milestone 달기
+- asignees 지정
+```
+
+### PR 템플릿
+
+```markdown
+# PR 내용
+
+...작업 내용...
+```
+
+### Issue 템플릿
+
+```markdown
+# 진행 상황
+
+...체크포인트...
+```
 
 <br>
 <details>
