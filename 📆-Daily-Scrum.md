@@ -53,6 +53,7 @@
 
 ### 오늘 한 일
 #### Figma 보충
+![image](https://user-images.githubusercontent.com/39405316/200719431-b5f0b9cd-3647-4190-b406-506412be25da.png)
 - 로그인 화면 (구글 로그인)
 - 영상 업로드 화면에 대한 고찰
     - 일반적인 업로드처럼 갤러리에서 선택하기
