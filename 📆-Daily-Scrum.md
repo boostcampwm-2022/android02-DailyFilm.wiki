@@ -63,5 +63,50 @@
 - 내용 작성 화면에 대한 고찰
     - 배경에 영상이 재생되고 있고 그 위에 내용을 적기 1️⃣
     - 상단에 영상이 보이고 하단에 내용을 적기 2️⃣
+### 멘토님 미팅
+- 멘토님 자료
+    - 썸네일 추출
+        - [https://blog.naver.com/lys1900/221180556459](https://blog.naver.com/lys1900/221180556459)
+        - [https://stackoverflow.com/questions/57470749/android-how-do-i-get-thumbnail-from-a-video-uri](https://stackoverflow.com/questions/57470749/android-how-do-i-get-thumbnail-from-a-video-uri)
+- 숏츠 동영상 보기 화면
+    - viewPager로 구성
+- Activity vs Fragment
+    - 리소스가 무겁고, 동영상 크기 및 메모리를 위해서 Fragment 구성 보다는 Activity로 하는걸 추천
+    
+          -> 종료랑 시작이 명확하므로, 동영상 시작 종료 관련 처리가 간편한 느낌
+    
+- 동영상 불러오기
+    - 동영상 최적화에서 시간이 필요할것으로 예상
+- 동영상 편집
+    - [https://github.com/a914-gowtham/android-video-trimmer](https://github.com/a914-gowtham/android-video-trimmer)
+    - [https://github.com/Ahmedbadereldin/Video-Trimmer-Android](https://github.com/Ahmedbadereldin/Video-Trimmer-Android)
+        
+        
+- 동영상 기본 개념 (악 공부 필요)
+    - iframe
+    - decoding
+
+- 심화 기술 (참고)
+    - 네트워크 느릴경우 저화질로 스트리밍
+- UI Kit
+    - [https://www.figma.com/community/file/807688557354960949](https://www.figma.com/community/file/807688557354960949)
+    - [https://www.figma.com/file/Tp6rUcouQbl31zSoBEFG2P/Figma-Material-Design-System-v3_1-preview](https://www.figma.com/file/Tp6rUcouQbl31zSoBEFG2P/Figma-Material-Design-System-v3_1-preview)
+    - [https://kamushken.medium.com/prototyping-for-android-in-figma-9bdda0b94f4e](https://kamushken.medium.com/prototyping-for-android-in-figma-9bdda0b94f4e)
+
+## 미팅 종료 후 업무 분담 및 논의사항
+
+- 큰 틀
+    - 캘린더 : 준형, 재현
+    - 영상 : 무현, 동현
+- week1 분담 사항
+    - 각 파트별 회의 후 내용 정리 후 금요일 스크럼 시 공유
+- 금일 논의 된 분담기능
+    - Firebase 로그인
+    - 기본 화면 틀 구성
+    - DB 구조 설계
+- 추가 논의 필요 사항
+    - 로그인 페이지 필요 유무
 
 ### 내일 할 일
+- 파트별 회의 진행 후 오후 6시에 내용 중간 공유
+- 오전 스크럼시, MVVM 패턴 관련 Base 내용 논의
