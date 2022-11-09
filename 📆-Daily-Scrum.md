@@ -10,7 +10,7 @@
     
     -> [Feature List](https://konkukackr-my.sharepoint.com/:x:/g/personal/pdh1018_konkuk_ac_kr/ETsOOyHroTZIjF_Unl9DHgYBx9EifOzm46lHJjjVBcif_g?e=gi8AXI)
     
-- [Figma 화면 구성](https://www.figma.com/file/tp28ougm0WDPCBaQAqJuks/Kalendar-design-(Community)?node-id=0%3A1)
+- [Figma 화면 구성](https://www.figma.com/file/KfCz6EA177Wn8m8jlZ099h/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1?node-id=0%3A1)
     
   <img width="557" alt="image" src="https://user-images.githubusercontent.com/41554049/200275842-3783c7c3-9d15-4895-b886-209f9fea4e0d.png">
     
