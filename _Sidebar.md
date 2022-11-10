@@ -11,7 +11,6 @@
                 <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Conventions#git-%EC%BB%A8%EB%B2%A4%EC%85%98">⬛ Git Convention</a></li>
         </ul>
 
-
 <h1> 📅 Daily Scrum </h1>
 	<details>
 		<summary>
@@ -21,5 +20,6 @@
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-07-day01">2022-11-07 Day01</a></li>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-08-day02">2022-11-08 Day02</a></li>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-09-day03">2022-11-09 Day03</a></li>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-09-day04">2022-11-10 Day04</a></li>
 		</ul>
 	</details>
