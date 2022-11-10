@@ -110,3 +110,13 @@
 ### 내일 할 일
 - 파트별 회의 진행 후 오후 6시에 내용 중간 공유
 - 오전 스크럼시, MVVM 패턴 관련 Base 내용 논의
+
+## 2022-11-09 Day04
+1. Base, Hilt, Application 논의 및 셋팅
+   - Base 생성 및 적용
+   - Hilt Application 파일 수정
+       - registerActivityLifecycleCallbacks 추가를 통한 Logging
+
+2. 작업소 Fork
+
+3. 오후 작업 계획
