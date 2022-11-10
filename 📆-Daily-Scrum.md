@@ -111,12 +111,32 @@
 - 파트별 회의 진행 후 오후 6시에 내용 중간 공유
 - 오전 스크럼시, MVVM 패턴 관련 Base 내용 논의
 
+<br>
+
 ## 2022-11-09 Day04
-1. Base, Hilt, Application 논의 및 셋팅
+
+### 오늘 한 일
+
+**1. Base, Hilt, Application 논의 및 셋팅**
    - Base 생성 및 적용
    - Hilt Application 파일 수정
        - registerActivityLifecycleCallbacks 추가를 통한 Logging
 
-2. 작업소 Fork
+**2. 작업소 Fork**
 
-3. 오후 작업 계획
+**3. 금일 작업계획 공유**
+
+- **영상**
+    - 외부 라이브러리 참고
+    - MediaStore & ContentResolver 활용한 갤러리 내 비디오 불러오기
+    - 상단 영상 미리보기 재생에 대한 고찰
+    
+- **캘린더**
+    - 외부 라이브러리 참고 (멘토님 추천)
+    - ViewPager2 + RecyclerView or CustomView 활용하여 캘린더 구현
+    - RecyclerView로 먼저 구현한 후 성능상 문제 발생시 CustomView로 구현하여 비교
+
+### 내일 할 일
+- 기획공유 발표 전 모의 발표
+    - 피드백 후 수정, 예상 질문 도출
+- 회고 (다음주 계획)
