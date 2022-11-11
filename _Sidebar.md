@@ -21,5 +21,7 @@
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-08-day02">2022-11-08 Day02</a></li>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-09-day03">2022-11-09 Day03</a></li>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-09-day04">2022-11-10 Day04</a></li>
+                        <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-09-day05">2022-11-10 Day05</a></li>
+
 		</ul>
 	</details>
