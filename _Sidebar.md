@@ -25,3 +25,10 @@
                         <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#week1-%ED%9A%8C%EA%B3%A0">Week1 회고</a></li>
 		</ul>
 	</details>
+	<details>
+		<summary>
+			Week2
+		</summary>
+		<ul>
+		</ul>
+	</details>
