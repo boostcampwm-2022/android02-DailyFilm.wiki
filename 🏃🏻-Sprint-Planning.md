@@ -12,6 +12,8 @@
 
 ### 3. 상세 개발 일정 논의
 
+<img width="730" alt="image" src="https://user-images.githubusercontent.com/1384203/201576077-26065b0c-c02d-4359-b118-e593aab706ae.png">
+
 **커스텀 캘린더**
 
 - Day01~02 : Infinite ViewPager2 구현 & Calendar 객체 학습
