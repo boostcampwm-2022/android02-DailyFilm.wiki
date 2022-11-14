@@ -30,5 +30,6 @@
 			Week2
 		</summary>
 		<ul>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-14-day01">2022-11-14 Day01</a></li>
 		</ul>
 	</details>
