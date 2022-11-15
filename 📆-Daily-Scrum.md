@@ -208,3 +208,32 @@
 + 11-14 ~ 11-15 Custom Gallery 구현
 + 11-15 ~ 11-16 Custom Gallery에서 영상 미리보기 구현
 + 11-16 ~ 11-17 Firebase에 영상 업로드
+
+## 2022-11-15 Day02
+### 데모 관련 시나리오 내용 추가
+
+- 피그마 프로토 타입 링크 추가
+- 내용 보충
+
+### 전일 작업 내용 공유
+
+#### 영상
+
+- Custom gallery 구현
+    - ContentResolver, Media Store를 통한 갤러리 내에 비디오 data Load
+    - Paging 적용
+    - 안드로이드 버전에 따른 permission 추가
+
+#### 캘린더
+
+- Infinite ViewPager2 를 사용하여 무한 스크롤 확인
+- Fragment Position 적용
+- ViewPager2 Fragment에 Calendar 객체 전달
+- 캘린더에 표시할 날짜 Log 출력
+
+### 오늘 할 작업 공유
+
+- 영상
+    - Custom Gallery Item 클릭시 영상 미리보기 재생
+- 캘린더
+    - Recyclerview Item 전달하여 view 구성
