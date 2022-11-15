@@ -30,3 +30,6 @@
 
 - 페어 그룹별 학습 내용, 주간 계획 공유
 
+### 5. 데모 시나리오
+
+[Figma Prototype](https://www.figma.com/proto/KfCz6EA177Wn8m8jlZ099h/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1?page-id=0%3A1&node-id=15%3A325&viewport=-909%2C351%2C0.66&scaling=scale-down&starting-point-node-id=15%3A325)
