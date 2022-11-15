@@ -222,7 +222,7 @@
 - Custom gallery 구현
     - ContentResolver, Media Store를 통한 갤러리 내에 비디오 data Load
     - Paging 적용
-    - 안드로이드 버전에 따른 permission 추가
+    - 안드로이드 버전에 따른 Permission 분기
 
 #### 캘린더
 
