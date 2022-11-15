@@ -212,7 +212,7 @@
 ## 2022-11-15 Day02
 ### 데모 관련 시나리오 내용 추가
 
-- 피그마 프로토 타입 링크 추가
+- [피그마 프로토 타입 링크](https://www.figma.com/proto/KfCz6EA177Wn8m8jlZ099h/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1?page-id=0%3A1&node-id=15%3A325&viewport=-909%2C351%2C0.66&scaling=scale-down&starting-point-node-id=15%3A325) 추가
 - 내용 보충
 
 ### 전일 작업 내용 공유
