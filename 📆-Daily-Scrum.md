@@ -241,11 +241,17 @@
 
 ## 2022-11-16 Day03
 
-### 전일 작업 내용 공유
+### 캘린더
 
-#### 캘린더
+#### 전일 작업 내용
 
-**Day2 이슈**
+- RecyclerView 월별 달력 구현
+- x월, 주(일~토) 에 대한 View 는 Activity 로 분리
+- 아이템 클릭 이벤트 ( 사진, 날짜 )
+- 업로드 버튼 클릭 시 선택된 데이터 객체 보내기
+- 사진 Glide로 불러오기
+
+#### Day2 이슈
 
 > **ViewPager2 초기화 시 currentItem 애니메이션 설정 `setCurrentItem(int, boolean)`**
 > 
@@ -284,17 +290,9 @@ private fun initialDateList(): List<DateModel> {...}
     - emit 시점의 문제
     - ViewModel init 시점에 emit하고 그 이후 collect 되어서 화면에 나올 수가 없다.
 
-**작업 내용**
+### 영상
 
-- RecyclerView 월별 달력 구현
-- x월, 주(일~토) 에 대한 View 는 Activity 로 분리
-- 아이템 클릭 이벤트 ( 사진, 날짜 )
-- 업로드 버튼 클릭 시 선택된 데이터 객체 보내기
-- 사진 Glide로 불러오기
-
-#### 영상
-
-**전일 작업내용**
+#### 전일 작업내용
 
 - Custom Gallery 구현
     - GridLayout으로 디바이스 내의 영상 목록 출력
@@ -306,7 +304,7 @@ private fun initialDateList(): List<DateModel> {...}
             - 첫번째 영상 자동 재생
             - 영상 반복 재생
 
-**Day2 이슈**
+#### Day2 이슈
 
 - Paging  원리 이해
 - Flow 이해
