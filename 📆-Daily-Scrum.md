@@ -241,11 +241,11 @@
 
 ## 2022-11-16 Day03
 
-## 전일 작업 내용 공유
+### 전일 작업 내용 공유
 
-## 캘린더
+#### 캘린더
 
-### Day2 이슈
+**Day2 이슈**
 
 > **ViewPager2 초기화 시 currentItem 애니메이션 설정 `setCurrentItem(int, boolean)`**
 > 
@@ -284,7 +284,7 @@ private fun initialDateList(): List<DateModel> {...}
     - emit 시점의 문제
     - ViewModel init 시점에 emit하고 그 이후 collect 되어서 화면에 나올 수가 없다.
 
-### 작업 내용
+**작업 내용**
 
 - RecyclerView 월별 달력 구현
 - x월, 주(일~토) 에 대한 View 는 Activity 로 분리
@@ -292,9 +292,9 @@ private fun initialDateList(): List<DateModel> {...}
 - 업로드 버튼 클릭 시 선택된 데이터 객체 보내기
 - 사진 Glide로 불러오기
 
-## 영상
+#### 영상
 
-### 전일 작업내용
+**전일 작업내용**
 
 - Custom Gallery 구현
     - GridLayout으로 디바이스 내의 영상 목록 출력
@@ -305,17 +305,15 @@ private fun initialDateList(): List<DateModel> {...}
         - ExoPlayer 활용
             - 첫번째 영상 자동 재생
             - 영상 반복 재생
-            - 
-            
 
-### Day2 이슈
+**Day2 이슈**
 
 - Paging  원리 이해
 - Flow 이해
 
-## 오늘 할 작업 공유
+### 오늘 할 작업 공유
 
-### 캘린더
+#### 캘린더
 
 - 아이템 클릭시 UI 변경 (background, Text 색상 변경)
 - 이전 달, 다음 달 날짜 UI 다르게 표시 & 클릭 못하도록 변경
@@ -324,7 +322,7 @@ private fun initialDateList(): List<DateModel> {...}
 - Date Picker 로 정해진 날짜로 넘어가기
 - 전체적인 캘린더 UI 다듬기
 
-## 영상
+#### 영상
 
 - Firestore 영상 업로드
 - Paging, Flow 학습
