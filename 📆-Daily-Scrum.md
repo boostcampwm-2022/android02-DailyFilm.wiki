@@ -237,3 +237,6 @@
     - Custom Gallery Item 클릭시 영상 미리보기 재생
 - 캘린더
     - Recyclerview Item 전달하여 view 구성
+
+
+## 2022-11-16 Day03
