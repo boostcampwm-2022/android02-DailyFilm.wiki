@@ -240,3 +240,93 @@
 
 
 ## 2022-11-16 Day03
+
+## 전일 작업 내용 공유
+
+## 캘린더
+
+### Day2 이슈
+
+> **ViewPager2 초기화 시 currentItem 애니메이션 설정 `setCurrentItem(int, boolean)`**
+> 
+
+```kotlin
+// smoothScroll false 일 때 원래 position 부터 초기화
+if (!smoothScroll) {
+    mRecyclerView.scrollToPosition(item);
+    return;
+}
+
+// smoothScoll true 일 때, default 값인 3 page 전부터 원래 position 으로 
+// 스크롤 되는 애니메이션
+if (Math.abs(item - previousItem
+) > 3) {
+    mRecyclerView.scrollToPosition(item > previousItem ? item - 3 : item + 3);
+    // TODO(b/114361680): call smoothScrollToPosition synchronously (blocked by b/114019007)
+    mRecyclerView.post(new SmoothScrollToPosition(item, mRecyclerView));
+} else {
+    mRecyclerView.smoothScrollToPosition(item);
+}
+```
+
+> **DateModel list 를 초기화 하는 방법**
+> 
+
+```kotlin
+private val _dateFlow = MutableStateFlow(initialDateList())
+val dateFlow: StateFlow<List<DateModel>> = _dateFlow.asStateFlow()
+
+private fun initialDateList(): List<DateModel> {...}
+```
+
+- Shared vs State
+- Shared일 땐 왜 안됐나?
+    - emit 시점의 문제
+    - ViewModel init 시점에 emit하고 그 이후 collect 되어서 화면에 나올 수가 없다.
+
+### 작업 내용
+
+- RecyclerView 월별 달력 구현
+- x월, 주(일~토) 에 대한 View 는 Activity 로 분리
+- 아이템 클릭 이벤트 ( 사진, 날짜 )
+- 업로드 버튼 클릭 시 선택된 데이터 객체 보내기
+- 사진 Glide로 불러오기
+
+## 영상
+
+### 전일 작업내용
+
+- Custom Gallery 구현
+    - GridLayout으로 디바이스 내의 영상 목록 출력
+        - MediaStore + ContentResolver 활용
+        - Flow + Paging 라이브러리로 영상 목록 Load
+        - CoordinatorLayout으로 동적 UI 구성 (하단으로 스크롤 시, 영상 위로 밀기)
+    - 영상 선택 시 상단에 미리보기 재생
+        - ExoPlayer 활용
+            - 첫번째 영상 자동 재생
+            - 영상 반복 재생
+            - 
+            
+
+### Day2 이슈
+
+- Paging  원리 이해
+- Flow 이해
+
+## 오늘 할 작업 공유
+
+### 캘린더
+
+- 아이템 클릭시 UI 변경 (background, Text 색상 변경)
+- 이전 달, 다음 달 날짜 UI 다르게 표시 & 클릭 못하도록 변경
+- 캘린더 보여지게 하고 클릭 못하게 하기
+- 현재 달로 돌아오기
+- Date Picker 로 정해진 날짜로 넘어가기
+- 전체적인 캘린더 UI 다듬기
+
+## 영상
+
+- Firestore 영상 업로드
+- Paging, Flow 학습
+- 커스텀 갤러리 아이템 클릭시 클릭된 UI로 변경 및 다듬기
+- 커스텀 갤러리 화면 뒤로가기, 다음 추가
