@@ -326,3 +326,26 @@ private fun initialDateList(): List<DateModel> {...}
 - Paging, Flow 학습
 - 커스텀 갤러리 아이템 클릭시 클릭된 UI로 변경 및 다듬기
 - 커스텀 갤러리 화면 뒤로가기, 다음 추가
+
+## 2022-11-17 Day04
+### 오늘 할 일
+
+#### 캘린더
+
+- 월별 캘린더 스크롤시 Focus 자동 지정
+- 캘린더 디자인 개선
+
+#### 영상
+
+- 영상 선택 후 Firebase 업로드
+- 영상 선택시 해당 Item clicked UI 추가
+- 상단에 넘어가기 및 돌아가기 버튼 추가
+
+#### 데모 준비 - PM 04:00
+
+- Launcher Activity → LoginActivity로 변경
+- 캘린더 - 영상 Activity 연결하기
+- 데모 영상 준비
+- PPT 템플릿 간단하게 만들기
+
+#### 기술 공유 내용 준비
