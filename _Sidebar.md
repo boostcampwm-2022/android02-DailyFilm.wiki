@@ -36,7 +36,14 @@
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-17-day04">2022-11-17 Day04</a></li>
 		</ul>
 	</details>
-
+<details>
+		<summary>
+			Week3
+		</summary>
+		<ul>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-21-day01">2022-11-21 Day01</a></li>
+		</ul>
+	</details>
 <h1> 🏃🏻 Sprint Planning </h1>
 	<ul>
                 <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%8F%83%F0%9F%8F%BB-Sprint-Planning#week2-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">Week2</a></li>
