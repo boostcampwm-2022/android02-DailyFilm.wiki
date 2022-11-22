@@ -42,6 +42,7 @@
 		</summary>
 		<ul>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-21-day01">2022-11-21 Day01</a></li>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-22-day02">2022-11-22 Day02</a></li>
 		</ul>
 	</details>
 <h1> 🏃🏻 Sprint Planning </h1>
