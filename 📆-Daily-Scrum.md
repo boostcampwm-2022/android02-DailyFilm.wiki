@@ -357,3 +357,44 @@ private fun initialDateList(): List<DateModel> {...}
 ### 스프린트 계획 회의진행
 - [week3 스프린트 회의 결과](https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%8F%83%F0%9F%8F%BB-Sprint-Planning#week3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+
+## 2022-11-22 Day02
+
+### Day1 작업 내용 공유
+
+**캘린더**
+
+- Glide 이슈 해결
+- 아이템 높이 변경
+    - 화면 크기에 맞게 동적 높이 부여
+    - 한 달에 5주, 6주 구분하여 날짜 높이 변경
+- 커스텀 DatePicker 구현
+
+**영상**
+
+- 영상 업로드 화면 추가
+    - 뒷 배경 영상 재생
+    - 사용자 텍스트 작성
+- Firebase  Realtime database 업로드
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- Fragment, Activity 코드 정리
+- 실제 썸네일 적용
+
+**영상**
+
+- 영상 편집 화면 구현 시작
+
+**공통**
+
+- collect 코드를 BindingAdapter로 걷어내는 부분 태환님께 조언듣기
+
+**데이터 구조 수정**
+
+- UID
+    - 년월일 (20220101 형식)
+        - 영상 URL
+        - 내용 텍스트
