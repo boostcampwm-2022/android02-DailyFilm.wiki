@@ -444,3 +444,34 @@ private fun initialDateList(): List<DateModel> {...}
         - [ ]  동영상 편집 구현
         - [ ]  편집 된 동영상 내부 저장소 저장
     - [ ]  FFmpeg for Android 학습
+
+## 2022-11-24 Day04
+
+## Day3 작업 내용 공유
+
+**캘린더**
+
+- firebase 실시간 업데이트 리스너 처리
+- fragment, activity 코드 정리
+
+**영상**
+
+- 영상 편집 API 호환성 해결 (접근 권한)
+- 영상 선택 화면
+    - 선택된 Item 알파값 변경
+    - Toolbar Collapse 조절
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- firebase 실시간 업데이트 리스너 flow lifecycle 처리
+- Room 적용
+- 한 달 영상 전체 재생 구현, 영상 재생 화면에서 스와이프 구현
+
+**영상**
+
+- 다음 버튼 가시성 개선 및 툴바 관련 작
+- 내용 작성 화면 리팩토링
+    - 글자 크기 변경
+    - 백그라운드 색상이 글자 트래킹하도록 하기
