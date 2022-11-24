@@ -447,7 +447,7 @@ private fun initialDateList(): List<DateModel> {...}
 
 ## 2022-11-24 Day04
 
-## Day3 작업 내용 공유
+### Day3 작업 내용 공유
 
 **캘린더**
 
