@@ -481,4 +481,4 @@ private fun initialDateList(): List<DateModel> {...}
 ## 2022-11-28 Day01
 
 ### 스프린트 계획 회의진행
-- [week3 스프린트 회의 결과]
+- [week4 스프린트 회의 결과]
