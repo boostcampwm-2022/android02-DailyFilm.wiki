@@ -475,3 +475,10 @@ private fun initialDateList(): List<DateModel> {...}
 - 내용 작성 화면 리팩토링
     - 글자 크기 변경
     - 백그라운드 색상이 글자 트래킹하도록 하기
+
+# Week4
+
+## 2022-11-28 Day01
+
+### 스프린트 계획 회의진행
+- [week3 스프린트 회의 결과]
