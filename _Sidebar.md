@@ -43,8 +43,8 @@
 		<ul>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-21-day01">2022-11-21 Day01</a></li>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-22-day02">2022-11-22 Day02</a></li>
-                       <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-23-day03">2022-11-23 Day03</a></li>
-                       <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-24-day04">2022-11-24 Day04</a></li>
+                        <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-23-day03">2022-11-23 Day03</a></li>
+                        <li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-24-day04">2022-11-24 Day04</a></li>
 		</ul>
 	</details>
 	<details>
@@ -53,6 +53,7 @@
 		</summary>
 		<ul>
 			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-28-day01">2022-11-28 Day01</a></li>
+			<li><a href="https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%93%86-Daily-Scrum#2022-11-29-day02">2022-11-29 Day02</a></li>
 		</ul>
 	</details>
 <h1> 🏃🏻 Sprint Planning </h1>
