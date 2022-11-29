@@ -482,3 +482,32 @@ private fun initialDateList(): List<DateModel> {...}
 
 ### 스프린트 계획 회의진행
 - [week4 스프린트 회의 결과](https://github.com/boostcampwm-2022/android02-DailyFilm/wiki/%F0%9F%8F%83%F0%9F%8F%BB-Sprint-Planning#week4-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+## 2022-11-29 Day02
+
+### Day1 작업 내용 공유
+
+**캘린더**
+
+- 전체 재생 날짜, 텍스트 변경 구현
+- 버벅거림 현상 체크
+
+**영상**
+
+- 영상 압축 기능 구현
+- 자동 로그인 기능 구현
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- 멘토링 후 버벅거림 해결해보기
+- 한 달 기준 영상 재생 화면 swipe 적용
+
+**영상**
+
+- 내용 작성 화면 개선 (SpanningString 적용)
+
+**공통**
+
+- 멘토님 미팅 (오후 4시)
