@@ -511,3 +511,34 @@ private fun initialDateList(): List<DateModel> {...}
 **공통**
 
 - 멘토님 미팅 (오후 4시)
+
+## 2022-11-30 Day03
+
+### Day2 작업 내용 공유
+
+**캘린더**
+
+- 영상 재생 화면 Swipe 기능 추가
+    - 한 달 영상 전체 Swipe
+- RecyclerView 공유 Pool 사용 시도
+
+**영상**
+
+- Video 선택화면 UI 개선
+- 내용 작성화면(업로드 화면) UI 개선
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- Room 적용
+- RecyclerView 공유 Pool 관련 학습
+
+**영상**
+
+- 내용 작성화면 개선 마무리
+- 권한 거절 대처방안 고려해보기
+
+**공통**
+
+- Android03 팀과 미팅
