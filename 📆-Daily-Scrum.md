@@ -542,3 +542,34 @@ private fun initialDateList(): List<DateModel> {...}
 **공통**
 
 - Android03 팀과 미팅
+
+## 2022-12-01 Day04
+
+### Day3 작업 내용 공유
+
+**캘린더**
+
+- Room을 이용한 Caching (1년 단위)
+
+**영상**
+
+- Permisson 요청에 대한 학습
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- RecyclerView 공유 Pool 관련 학습
+- 월별 캘린더 성능 향상
+
+**영상**
+
+- 남은 작업 처리
+    - Permission 횟수에 따른 Rationale 구현
+    - 내용 작성 화면 버튼 위치 옮기기
+
+**공통**
+
+- 데모 PPT
+- 버전 업데이트
+- [README.md](http://readme.md/) 작성
