@@ -245,7 +245,7 @@ ViewPager2를 이용한 무한스크롤 | Calendar | 유저가 다음 달 또는
 
 ### 3. 상세 개발 일정 논의
 
-![스크린샷 2022-12-05 오전 11.12.01.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6e68fa8b-e93c-4a3d-852e-4ae01cc28e66/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-12-05_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.12.01.png)
+<img width="512" alt="스크린샷 2022-12-05 오전 11 12 01" src="https://user-images.githubusercontent.com/1384203/205535241-1ba64f7a-caa4-4d15-a54e-c2243b81850a.png">
 
 **커스텀 캘린더 + 영상 재생 화면**
 
