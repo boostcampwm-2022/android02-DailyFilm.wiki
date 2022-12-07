@@ -623,7 +623,7 @@ private fun initialDateList(): List<DateModel> {...}
 - **FlowChart 추가하기 @재현 김**
 - **Companion const 상수들 private로 변경하여 각각 액티비티 or 프래그먼트에 만들어두기**
 - **View와 관계없는 로직들 (계산하는 것들) ViewModel의 메서드로 옮겨서 호출하는 형태로 변경하기**
-- `showKeyboard` util 로 빼기**
+- `showKeyboard` util 로 빼기
 - **ValueAnimator duration 상수 값 string resource 정리**
 - binding null하지 않아도 잘 돌아감 (그래서 태환님은 따로 처리 안 한다고 함)
 →  ViewHolder 재사용되기 때문
