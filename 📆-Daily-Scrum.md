@@ -614,7 +614,6 @@ private fun initialDateList(): List<DateModel> {...}
 
 - 영상 업로드 프로세스 코드 정리
     - 커스텀 갤러리 데이터 받아오는 로직 Result 클래스 래핑 수정
-
 - 라이브라리 내부 소스 분석
 - 내용 보기 화면 개선 작업
 
