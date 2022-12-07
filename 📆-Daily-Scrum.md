@@ -600,3 +600,31 @@ private fun initialDateList(): List<DateModel> {...}
 
 - 이력서 작성
 - **[Firebase App Distribution](https://firebase.google.com/docs/app-distribution)**
+
+## 2022-12-07 Day03
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- 커스텀 레이아웃 캘린더 구현 및 성능 비교
+- 캘린더, 영상 재생 화면 디자인 개선
+
+**영상**
+
+- 영상 업로드 프로세스 코드 정리
+    - 커스텀 갤러리 데이터 받아오는 로직 Result 클래스 래핑 수정
+
+- 라이브라리 내부 소스 분석
+- 내용 보기 화면 개선 작업
+
+
+### 멘토링 내용 수정하기
+
+- **FlowChart 추가하기 @재현 김**
+- **Companion const 상수들 private로 변경하여 각각 액티비티 or 프래그먼트에 만들어두기**
+- **View와 관계없는 로직들 (계산하는 것들) ViewModel의 메서드로 옮겨서 호출하는 형태로 변경하기**
+- `showKeyboard` util 로 빼기**
+- **ValueAnimator duration 상수 값 string resource 정리**
+- binding null하지 않아도 잘 돌아감 (그래서 태환님은 따로 처리 안 한다고 함)
+→  ViewHolder 재사용되기 때문
