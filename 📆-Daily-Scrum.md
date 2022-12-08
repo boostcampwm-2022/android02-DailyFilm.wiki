@@ -627,3 +627,44 @@ private fun initialDateList(): List<DateModel> {...}
 - **ValueAnimator duration 상수 값 string resource 정리**
 - binding null하지 않아도 잘 돌아감 (그래서 태환님은 따로 처리 안 한다고 함)
 →  ViewHolder 재사용되기 때문
+
+## 2022-12-08 Day04
+
+### Day03 작업한 내 공유
+
+**캘린더**
+
+- CustomCalendar 뷰 계층 제거 작업
+    - CalendarCustomView - viewGroup 구현
+    - DateCustomView - textView 구현
+    - ImageCustomView - ImageView 구현
+
+**영상**
+
+- Paging 심화 학습
+    - LoadState
+- 내용 보기 및 작성 화면 개선
+    - ReplacementSpan
+    - LineBackgroundSpan
+
+**공통**
+
+- Flowchart 작성
+
+### 오늘 할 작업 공유
+
+**캘린더**
+
+- transition 설정
+- alpha 값 변경, 리스너 달기
+
+**영상**
+
+- 라이브러리 학습
+- 내용 보기 화면 개선 마무리
+    - 내용 숨기기 버튼 추가
+    - 영상 로딩까지 Player에 썸네일 보여주기
+
+**공통**
+
+- 앱 배포
