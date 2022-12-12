@@ -668,3 +668,9 @@ private fun initialDateList(): List<DateModel> {...}
 **공통**
 
 - 앱 배포
+
+# Week6
+
+## 2022-12-12 Day01
+
+- 최종 발표 계획 회의
