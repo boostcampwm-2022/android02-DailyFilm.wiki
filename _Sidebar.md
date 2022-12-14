@@ -14,7 +14,7 @@
 <h1> 🧐 도전 과제 </h1>
         <ul>
                 <li><a href="https://boostcamp-wm.notion.site/Custom-Gallery-3381ff209c1d40748f8a1da554269dbc">🤜🏼 Custom Gallery 구현</a></li>
-                <li><a href="https://boostcamp-wm.notion.site/96c42e7358e348ff8ae85b4c24e96b59">🎞️ 영상 편집 라이브러리 커스텀 및 압축률 개선</a></li>
+                <li><a href="https://boostcamp-wm.notion.site/96c42e7358e348ff8ae85b4c24e96b59">🎞️ 영상 편집 library 커스텀 및 압축률 개선</a></li>
                 <li><a href="https://boostcamp-wm.notion.site/Room-Caching-40d2ade389214f29b649df58033567d4">💽 Room Caching 성능 개선</a></li>
                 <li><a href="https://boostcamp-wm.notion.site/CustomCalendar-7db6dc942aac48e5b7205a5da4abc1a8">📆 Custom Calendar 렌더링 성능 개선</a></li>
         </ul>
