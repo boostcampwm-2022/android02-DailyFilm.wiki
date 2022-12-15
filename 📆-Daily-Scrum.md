@@ -716,3 +716,18 @@ private fun initialDateList(): List<DateModel> {...}
 
 - 발표 영상 녹화
 - 데모 영상 제작
+
+
+### Day3 작업 내용
+
+- 발표 영상 제작
+- 데모 영상 제작
+- 기술적 도전 과제 문서 작성
+
+## 2022-12-15 Day04
+
+### 오늘 할 작업 공유
+
+- 도전 과제 문서 보강
+- Backlog 작성
+- Github Wiki에 노션 정보 공유 문서들 추가
