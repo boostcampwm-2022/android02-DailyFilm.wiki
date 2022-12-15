@@ -13,10 +13,10 @@
 
 <h1> 🧐 도전 과제 </h1>
         <ul>
-                <li><a href="https://boostcamp-wm.notion.site/Custom-Gallery-3381ff209c1d40748f8a1da554269dbc">🤜🏼 Custom Gallery 구현</a></li>
-                <li><a href="https://boostcamp-wm.notion.site/96c42e7358e348ff8ae85b4c24e96b59">🎞️ 영상 편집 library 커스텀 및 압축률 개선</a></li>
-                <li><a href="https://boostcamp-wm.notion.site/Room-Caching-40d2ade389214f29b649df58033567d4">💽 Room Caching 성능 개선</a></li>
-                <li><a href="https://boostcamp-wm.notion.site/CustomCalendar-7db6dc942aac48e5b7205a5da4abc1a8">📆 Custom Calendar 렌더링 성능 개선</a></li>
+                <li><a href="https://bh1018.notion.site/Custom-Gallery-b980307ba3474e81937f0f4ba9e970c6">🤜🏼 Custom Gallery 구현</a></li>
+                <li><a href="https://bh1018.notion.site/10ca9068a8e84a499683258373d54004">🎞️ 영상 편집 library 커스텀 및 압축률 개선</a></li>
+                <li><a href="https://bh1018.notion.site/Room-Caching-abd967e143854f1bac17f53578374dbf">💽 Room Caching 성능 개선</a></li>
+                <li><a href="https://bh1018.notion.site/CustomCalendar-dda62b0394c94657a640f31935b6d9a4">📆 Custom Calendar 렌더링 성능 개선</a></li>
         </ul>
 
 <h1> 📅 Daily Scrum </h1>
