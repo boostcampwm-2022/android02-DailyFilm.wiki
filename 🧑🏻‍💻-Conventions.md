@@ -110,6 +110,10 @@ description은 테마 속성으로 분리
 
 <br>
 
+### **Dimensions 컨벤션**
+
+[참고 자료](https://medium.com/@june.pravin/dimensions-by-conventions-92b422e2216e)
+
 ## **코틀린 컨벤션**
 
 ### **클래스 명**
