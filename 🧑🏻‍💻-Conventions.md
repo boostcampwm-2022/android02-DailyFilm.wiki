@@ -110,9 +110,64 @@ description은 테마 속성으로 분리
 
 <br>
 
-### **Dimensions 컨벤션**
+<html>
+<body>
+<!--StartFragment--><h3>Dimensions 컨벤션</h3>
+<p><strong>Mnemonic 사용</strong></p>
+<p>가장 일반적인 margin/padding <strong><code>16dp</code>  = ‘일반 치수 크기의 100% 사용’</strong></p>
+<pre><code class="language-xml">&lt;dimen name=&quot;small_25&quot;&gt;2dp&lt;/dimen&gt;
+&lt;dimen name=&quot;small_50&quot;&gt;4dp&lt;/dimen&gt;
+&lt;dimen name=&quot;small_100&quot;&gt;8dp&lt;/dimen&gt;   &lt;!-- 50% of normal = 8dp --&gt;
 
-[참고 자료](https://medium.com/@june.pravin/dimensions-by-conventions-92b422e2216e)
+&lt;dimen name=&quot;normal_100&quot;&gt;16dp&lt;/dimen&gt; &lt;!-- 100% of normal = 16dp --&gt;
+&lt;dimen name=&quot;normal_125&quot;&gt;20dp&lt;/dimen&gt; &lt;!-- 125% of normal = 16dp + 4dp = 20dp --&gt;
+&lt;dimen name=&quot;normal_150&quot;&gt;24dp&lt;/dimen&gt;
+&lt;dimen name=&quot;normal_175&quot;&gt;28dp&lt;/dimen&gt;
+
+&lt;dimen name=&quot;large_100&quot;&gt;32dp&lt;/dimen&gt;  &lt;!-- large_100 = 2 x normal_100 --&gt;
+&lt;dimen name=&quot;large_125&quot;&gt;40dp&lt;/dimen&gt;
+&lt;dimen name=&quot;large_150&quot;&gt;48dp&lt;/dimen&gt;
+&lt;dimen name=&quot;large_175&quot;&gt;56dp&lt;/dimen&gt;
+&lt;dimen name=&quot;large_200&quot;&gt;64dp&lt;/dimen&gt;
+</code></pre>
+<p>일반 치수에 비해 <strong>훨씬 큰 dimensions의 경우</strong></p>
+<ul>
+<li>기본 형식 : <code>[what]_[where]_[des]_[size]</code> ex) keyline_all_text</li>
+</ul>
+<pre><code class="language-xml">&lt;dimen name=&quot;size_selectVideo_player&quot;&gt;64dp&lt;/dimen&gt;
+</code></pre>
+<p><strong>&lt;WHAT&gt;</strong></p>
+
+
+Prefix | Usage
+-- | --
+width | width in dp
+height | height in dp
+size | if width == height
+margin | margin in dp
+padding | padding in dp
+elevation | elevation in dp
+keyline | absolute keyline measured from view edge in dp
+textsize | size of text in sp
+
+
+<p><a href="https://medium.com/@june.pravin/dimensions-by-conventions-92b422e2216e">Android - Dimensions by Conventions</a></p>
+<h3>Style 네이밍</h3>
+<ul>
+<li>카멜케이스</li>
+<li>기본 형식: <code>[des][View]</code> ex) customText</li>
+</ul>
+<pre><code class="language-xml">&lt;style name=&quot;selectVideoOptionImage&quot; parent=&quot;Widget.AppCompat.ImageButton&quot;&gt;
+    &lt;item name=&quot;android:layout_width&quot;&gt;@dimen/large_125&lt;/item&gt;
+    &lt;item name=&quot;android:layout_height&quot;&gt;@dimen/large_125&lt;/item&gt;
+    &lt;item name=&quot;elevation&quot;&gt;@dimen/small_25&lt;/item&gt;
+    &lt;item name=&quot;android:padding&quot;&gt;@dimen/small_100&lt;/item&gt;
+&lt;/style&gt;
+</code></pre>
+<p><a href="https://developer.android.com/guide/topics/resources/style-resource">Style resource | Android Developers</a></p>
+<!--EndFragment-->
+</body>
+</html>
 
 ## **코틀린 컨벤션**
 
@@ -468,4 +523,64 @@ footer(option)
                 <li><a href="https://woowabros.github.io/experience/2020/12/31/developing-an-android-app-in-one-person.html">혼자서 안드로이드 App 개발하기</a></li>
                 <li><a href="https://jeroenmols.com/blog/2016/03/07/resourcenaming/">xml 네이밍</a></li>
         </ul>
-</details>
+</details>### Dimensions 컨벤션
+
+**Mnemonic 사용**
+
+가장 일반적인 margin/padding **`16dp`  = ‘일반 치수 크기의 100% 사용’**
+
+```xml
+<dimen name="small_25">2dp</dimen>
+<dimen name="small_50">4dp</dimen>
+<dimen name="small_100">8dp</dimen>   <!-- 50% of normal = 8dp -->
+
+<dimen name="normal_100">16dp</dimen> <!-- 100% of normal = 16dp -->
+<dimen name="normal_125">20dp</dimen> <!-- 125% of normal = 16dp + 4dp = 20dp -->
+<dimen name="normal_150">24dp</dimen>
+<dimen name="normal_175">28dp</dimen>
+
+<dimen name="large_100">32dp</dimen>  <!-- large_100 = 2 x normal_100 -->
+<dimen name="large_125">40dp</dimen>
+<dimen name="large_150">48dp</dimen>
+<dimen name="large_175">56dp</dimen>
+<dimen name="large_200">64dp</dimen>
+```
+
+일반 치수에 비해 **훨씬 큰 dimensions의 경우**
+
+- 기본 형식 : `[what]_[where]_[des]_[size]` ex) keyline_all_text
+
+```xml
+<dimen name="size_selectVideo_player">64dp</dimen>
+```
+
+**<WHAT>**
+
+| Prefix | Usage |
+| --- | --- |
+| width | width in dp |
+| height | height in dp |
+| size | if width == height |
+| margin | margin in dp |
+| padding | padding in dp |
+| elevation | elevation in dp |
+| keyline | absolute keyline measured from view edge in dp |
+| textsize | size of text in sp |
+
+[[Android - Dimensions by Conventions](https://medium.com/@june.pravin/dimensions-by-conventions-92b422e2216e)](https://medium.com/@june.pravin/dimensions-by-conventions-92b422e2216e)
+
+### Style 네이밍
+
+- 카멜케이스
+- 기본 형식: `[des][View]` ex) customText
+
+```xml
+<style name="selectVideoOptionImage" parent="Widget.AppCompat.ImageButton">
+    <item name="android:layout_width">@dimen/large_125</item>
+    <item name="android:layout_height">@dimen/large_125</item>
+    <item name="elevation">@dimen/small_25</item>
+    <item name="android:padding">@dimen/small_100</item>
+</style>
+```
+
+[[Style resource | Android Developers](https://developer.android.com/guide/topics/resources/style-resource)](https://developer.android.com/guide/topics/resources/style-resource)
