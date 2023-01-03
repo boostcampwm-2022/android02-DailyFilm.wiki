@@ -134,7 +134,7 @@ description은 테마 속성으로 분리
 <ul>
 <li>기본 형식 : <code>[what]_[where]_[des]_[size]</code> ex) keyline_all_text</li>
 </ul>
-<pre><code class="language-xml">&lt;dimen name=&quot;size_selectVideo_player&quot;&gt;64dp&lt;/dimen&gt;
+<pre><code class="language-xml">&lt;dimen name=&quot;size_selectVideo_player&quot;&gt;500dp&lt;/dimen&gt;
 </code></pre>
 <p><strong>&lt;WHAT&gt;</strong></p>
 
